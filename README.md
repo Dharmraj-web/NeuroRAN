@@ -1,4 +1,7 @@
 # NeuroRAN: AI-Native 5G NR OFDM Neural Receiver
+[![Live 5G Simulator](https://img.shields.io/badge/Live_Demo-NeuroRAN_5G_Simulator-10b981?style=for-the-badge&logo=streamlit)](https://neuroran-5g.streamlit.app/)
+
+Interactive 5G NR physical-layer receiver simulator powered by a **299.1K-parameter 2D ResNet** (`PyTorch` + `NVIDIA Sionna`), achieving **~2.0 dB coding gain**, **up to 7× lower BLER** in zero-shot 100 km/h `TDL-C` highway Doppler tests, and **0.335 ms/slot** GPU inference latency.
 
 **NeuroRAN** replaces classical 5G physical-layer receiver blocks (**Least-Squares Channel Estimation**, **LMMSE Equalization**, and **APP QAM Demapping**) with a unified, end-to-end **Dilated 2D Residual Convolutional Network** (`299,140` parameters) trained directly on 3GPP TR 38.901 multipath fading channels using **PyTorch** and **NVIDIA Sionna**.
 
